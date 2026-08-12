@@ -1,0 +1,49 @@
+:root {
+  --bg: #0f1c16;
+  --bg-elevated: #16261e;
+  --ink: #e8f0ea;
+  --muted: #9aada1;
+  --line: rgba(232, 240, 234, 0.12);
+  --accent: #7ec8a3;
+  --warn: #e8b86d;
+  --radius: 18px;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse 80% 50% at 10% -10%, #1a3d2e 0%, transparent 55%),
+    radial-gradient(ellipse 60% 40% at 100% 0%, #243528 0%, transparent 45%),
+    linear-gradient(165deg, #0c1612 0%, #122018 40%, #0f1c16 100%);
+  background-attachment: fixed;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
